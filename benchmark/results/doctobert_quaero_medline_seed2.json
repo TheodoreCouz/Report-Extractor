@@ -1,0 +1,161 @@
+{
+  "model": "doctolib-lab/doctobert-fr-base fine-tuned (supervised)",
+  "benchmark": "quaero_medline",
+  "seed": 2,
+  "hyperparameters": {
+    "benchmark": "quaero_medline",
+    "seed": 2,
+    "model": "doctobert",
+    "epochs": 20,
+    "lr": 5e-05,
+    "batch_size": 16
+  },
+  "best_val_strict_f1": 0.6310553633217992,
+  "best_checkpoint": "/home/cousin/research/Report-Extractor/benchmark/checkpoints/doctobert_quaero_medline_seed2/checkpoint-689",
+  "test_sentences": 833,
+  "test_seconds": 0.5442879237234592,
+  "metrics": {
+    "strict": {
+      "micro": {
+        "precision": 0.6142975893599335,
+        "recall": 0.6384449244060475,
+        "f1": 0.6261385299724634,
+        "support": 2315
+      },
+      "macro_f1": 0.510932428182574,
+      "per_type": {
+        "ANAT": {
+          "precision": 0.55078125,
+          "recall": 0.5755102040816327,
+          "f1": 0.562874251497006,
+          "support": 245
+        },
+        "CHEM": {
+          "precision": 0.6480263157894737,
+          "recall": 0.7323420074349443,
+          "f1": 0.68760907504363,
+          "support": 269
+        },
+        "DEVI": {
+          "precision": 0.30434782608695654,
+          "recall": 0.23333333333333334,
+          "f1": 0.26415094339622636,
+          "support": 30
+        },
+        "DISO": {
+          "precision": 0.6410923276983095,
+          "recall": 0.6680216802168022,
+          "f1": 0.6542800265428003,
+          "support": 738
+        },
+        "GEOG": {
+          "precision": 0.7083333333333334,
+          "recall": 0.6938775510204082,
+          "f1": 0.7010309278350516,
+          "support": 49
+        },
+        "LIVB": {
+          "precision": 0.7269503546099291,
+          "recall": 0.779467680608365,
+          "f1": 0.7522935779816513,
+          "support": 263
+        },
+        "OBJC": {
+          "precision": 0.21739130434782608,
+          "recall": 0.15151515151515152,
+          "f1": 0.17857142857142858,
+          "support": 33
+        },
+        "PHEN": {
+          "precision": 0.30303030303030304,
+          "recall": 0.25,
+          "f1": 0.27397260273972607,
+          "support": 40
+        },
+        "PHYS": {
+          "precision": 0.3875968992248062,
+          "recall": 0.42735042735042733,
+          "f1": 0.40650406504065034,
+          "support": 117
+        },
+        "PROC": {
+          "precision": 0.6233766233766234,
+          "recall": 0.632768361581921,
+          "f1": 0.6280373831775701,
+          "support": 531
+        }
+      }
+    },
+    "lenient": {
+      "micro": {
+        "precision": 0.7660016625103907,
+        "recall": 0.7896328293736501,
+        "f1": 0.7776377590348348,
+        "support": 2315
+      },
+      "macro_f1": 0.632809932296302,
+      "per_type": {
+        "ANAT": {
+          "precision": 0.6796875,
+          "recall": 0.6938775510204082,
+          "f1": 0.6867092280905398,
+          "support": 245
+        },
+        "CHEM": {
+          "precision": 0.7664473684210527,
+          "recall": 0.8475836431226765,
+          "f1": 0.804976172256779,
+          "support": 269
+        },
+        "DEVI": {
+          "precision": 0.6086956521739131,
+          "recall": 0.4666666666666667,
+          "f1": 0.5283018867924527,
+          "support": 30
+        },
+        "DISO": {
+          "precision": 0.8530559167750326,
+          "recall": 0.8834688346883469,
+          "f1": 0.8679960548585716,
+          "support": 738
+        },
+        "GEOG": {
+          "precision": 0.75,
+          "recall": 0.7142857142857143,
+          "f1": 0.7317073170731706,
+          "support": 49
+        },
+        "LIVB": {
+          "precision": 0.8085106382978723,
+          "recall": 0.870722433460076,
+          "f1": 0.8384641325817795,
+          "support": 263
+        },
+        "OBJC": {
+          "precision": 0.34782608695652173,
+          "recall": 0.24242424242424243,
+          "f1": 0.28571428571428575,
+          "support": 33
+        },
+        "PHEN": {
+          "precision": 0.3333333333333333,
+          "recall": 0.275,
+          "f1": 0.3013698630136986,
+          "support": 40
+        },
+        "PHYS": {
+          "precision": 0.4728682170542636,
+          "recall": 0.5213675213675214,
+          "f1": 0.4959349593495935,
+          "support": 117
+        },
+        "PROC": {
+          "precision": 0.7829313543599258,
+          "recall": 0.7909604519774012,
+          "f1": 0.7869254232321484,
+          "support": 531
+        }
+      }
+    }
+  }
+}

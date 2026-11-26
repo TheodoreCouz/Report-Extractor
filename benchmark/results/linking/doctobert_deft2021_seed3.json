@@ -1,0 +1,91 @@
+{
+  "model": "doctolib-lab/doctobert-fr-base fine-tuned (supervised)",
+  "benchmark": "deft2021",
+  "schema": "linking",
+  "seed": 3,
+  "hyperparameters": {
+    "benchmark": "deft2021",
+    "seed": 3,
+    "model": "doctobert",
+    "epochs": 20,
+    "lr": 5e-05,
+    "batch_size": 16,
+    "schema": "linking"
+  },
+  "best_val_strict_f1": 0.7801664355062413,
+  "best_checkpoint": "/home/cousin/research/Report-Extractor/benchmark/checkpoints/linking/doctobert_deft2021_seed3/checkpoint-2160",
+  "test_sentences": 1766,
+  "test_seconds": 1.3298416417092085,
+  "metrics": {
+    "strict": {
+      "micro": {
+        "precision": 0.7360763454317898,
+        "recall": 0.7426992896606156,
+        "f1": 0.7393729865639977,
+        "support": 6335
+      },
+      "macro_f1": 0.7962929312983187,
+      "per_type": {
+        "CONCEPT": {
+          "precision": 0.7264724376440997,
+          "recall": 0.7219329306394501,
+          "f1": 0.7241955704137066,
+          "support": 4801
+        },
+        "LATERALITE": {
+          "precision": 0.99079754601227,
+          "recall": 1.0,
+          "f1": 0.9953775038520801,
+          "support": 323
+        },
+        "MESURE": {
+          "precision": 0.7418300653594772,
+          "recall": 0.7909407665505227,
+          "f1": 0.7655986509274875,
+          "support": 574
+        },
+        "TEMPS": {
+          "precision": 0.6764275256222547,
+          "recall": 0.7252747252747253,
+          "f1": 0.7000000000000001,
+          "support": 637
+        }
+      }
+    },
+    "lenient": {
+      "micro": {
+        "precision": 0.932415519399249,
+        "recall": 0.9335438042620363,
+        "f1": 0.9329793207120782,
+        "support": 6335
+      },
+      "macro_f1": 0.9178251189271651,
+      "per_type": {
+        "CONCEPT": {
+          "precision": 0.9534688744498009,
+          "recall": 0.9387627577588002,
+          "f1": 0.9460586693299712,
+          "support": 4801
+        },
+        "LATERALITE": {
+          "precision": 0.99079754601227,
+          "recall": 1.0,
+          "f1": 0.9953775038520801,
+          "support": 323
+        },
+        "MESURE": {
+          "precision": 0.8071895424836601,
+          "recall": 0.8554006968641115,
+          "f1": 0.8305961153877763,
+          "support": 574
+        },
+        "TEMPS": {
+          "precision": 0.8696925329428989,
+          "recall": 0.9309262166405023,
+          "f1": 0.8992681871388326,
+          "support": 637
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,197 @@
+{
+  "model": "jknafou/TransBERT-bio-fr fine-tuned (supervised)",
+  "benchmark": "deft2021",
+  "seed": 1,
+  "hyperparameters": {
+    "benchmark": "deft2021",
+    "seed": 1,
+    "model": "transbert",
+    "epochs": 20,
+    "lr": 5e-05,
+    "batch_size": 16
+  },
+  "best_val_strict_f1": 0.7232430384542526,
+  "best_checkpoint": "/home/cousin/research/Report-Extractor/benchmark/checkpoints/transbert_deft2021_seed1/checkpoint-2430",
+  "test_sentences": 1766,
+  "test_seconds": 1.3429111540317535,
+  "metrics": {
+    "strict": {
+      "micro": {
+        "precision": 0.6344276841171251,
+        "recall": 0.6504730713245997,
+        "f1": 0.642350193154254,
+        "support": 5496
+      },
+      "macro_f1": 0.5889315467988989,
+      "per_type": {
+        "anatomie": {
+          "precision": 0.26573426573426573,
+          "recall": 0.19487179487179487,
+          "f1": 0.22485207100591717,
+          "support": 195
+        },
+        "date": {
+          "precision": 0.9603960396039604,
+          "recall": 0.9150943396226415,
+          "f1": 0.9371980676328503,
+          "support": 106
+        },
+        "dose": {
+          "precision": 0.6293706293706294,
+          "recall": 0.7563025210084033,
+          "f1": 0.6870229007633588,
+          "support": 119
+        },
+        "duree": {
+          "precision": 0.5686274509803921,
+          "recall": 0.696,
+          "f1": 0.6258992805755396,
+          "support": 125
+        },
+        "examen": {
+          "precision": 0.7428909952606635,
+          "recall": 0.7590799031476998,
+          "f1": 0.7508982035928145,
+          "support": 826
+        },
+        "frequence": {
+          "precision": 0.5344827586206896,
+          "recall": 0.36470588235294116,
+          "f1": 0.4335664335664336,
+          "support": 85
+        },
+        "mode": {
+          "precision": 0.673469387755102,
+          "recall": 0.8048780487804879,
+          "f1": 0.7333333333333334,
+          "support": 82
+        },
+        "moment": {
+          "precision": 0.5618279569892473,
+          "recall": 0.6510903426791277,
+          "f1": 0.6031746031746031,
+          "support": 321
+        },
+        "pathologie": {
+          "precision": 0.4585152838427948,
+          "recall": 0.4585152838427948,
+          "f1": 0.4585152838427948,
+          "support": 229
+        },
+        "sosy": {
+          "precision": 0.628657487091222,
+          "recall": 0.6983747609942639,
+          "f1": 0.6616847826086957,
+          "support": 2092
+        },
+        "substance": {
+          "precision": 0.7855670103092783,
+          "recall": 0.6490630323679727,
+          "f1": 0.710820895522388,
+          "support": 587
+        },
+        "traitement": {
+          "precision": 0.5986622073578596,
+          "recall": 0.5966666666666667,
+          "f1": 0.5976627712854758,
+          "support": 600
+        },
+        "valeur": {
+          "precision": 0.28735632183908044,
+          "recall": 0.1937984496124031,
+          "f1": 0.23148148148148148,
+          "support": 129
+        }
+      }
+    },
+    "lenient": {
+      "micro": {
+        "precision": 0.8092280390417036,
+        "recall": 0.8176855895196506,
+        "f1": 0.8134348308886792,
+        "support": 5496
+      },
+      "macro_f1": 0.7233568917415083,
+      "per_type": {
+        "anatomie": {
+          "precision": 0.3706293706293706,
+          "recall": 0.26666666666666666,
+          "f1": 0.31016825164594003,
+          "support": 195
+        },
+        "date": {
+          "precision": 1.0,
+          "recall": 0.9528301886792453,
+          "f1": 0.9758454106280194,
+          "support": 106
+        },
+        "dose": {
+          "precision": 0.7272727272727273,
+          "recall": 0.8739495798319328,
+          "f1": 0.7938931297709924,
+          "support": 119
+        },
+        "duree": {
+          "precision": 0.6666666666666666,
+          "recall": 0.808,
+          "f1": 0.7305605786618443,
+          "support": 125
+        },
+        "examen": {
+          "precision": 0.8637440758293838,
+          "recall": 0.8765133171912833,
+          "f1": 0.8700818489791545,
+          "support": 826
+        },
+        "frequence": {
+          "precision": 0.7931034482758621,
+          "recall": 0.6235294117647059,
+          "f1": 0.6981672394043529,
+          "support": 85
+        },
+        "mode": {
+          "precision": 0.7244897959183674,
+          "recall": 0.8658536585365854,
+          "f1": 0.788888888888889,
+          "support": 82
+        },
+        "moment": {
+          "precision": 0.7876344086021505,
+          "recall": 0.9034267912772586,
+          "f1": 0.8415662620770257,
+          "support": 321
+        },
+        "pathologie": {
+          "precision": 0.5720524017467249,
+          "recall": 0.5676855895196506,
+          "f1": 0.569860630092523,
+          "support": 229
+        },
+        "sosy": {
+          "precision": 0.8463855421686747,
+          "recall": 0.9220841300191205,
+          "f1": 0.8826147132575634,
+          "support": 2092
+        },
+        "substance": {
+          "precision": 0.8577319587628865,
+          "recall": 0.7086882453151618,
+          "f1": 0.7761194029850746,
+          "support": 587
+        },
+        "traitement": {
+          "precision": 0.8545150501672241,
+          "recall": 0.8116666666666666,
+          "f1": 0.8325399029148949,
+          "support": 600
+        },
+        "valeur": {
+          "precision": 0.41379310344827586,
+          "recall": 0.27906976744186046,
+          "f1": 0.3333333333333333,
+          "support": 129
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,225 @@
+{
+  "model": "doctolib-lab/finemed-entity-extractor-fr (zero-shot)",
+  "benchmark": "quaero_emea",
+  "threshold": 0.05,
+  "max_width": 16,
+  "max_pred_span_words": 16,
+  "prompt_style": "described",
+  "val_best_by_style": {
+    "plain": {
+      "setting": "plain|0.2",
+      "val_f1": 0.33870101986044016
+    },
+    "described": {
+      "setting": "described|0.05",
+      "val_f1": 0.49820574162679426
+    }
+  },
+  "val_sweep": {
+    "plain|0.01": 0.3307602339181287,
+    "plain|0.02": 0.33325318586198605,
+    "plain|0.03": 0.33317025440313114,
+    "plain|0.05": 0.3353323338330834,
+    "plain|0.1": 0.3377892030848329,
+    "plain|0.15": 0.3369250985545335,
+    "plain|0.2": 0.33870101986044016,
+    "plain|0.25": 0.33787465940054495,
+    "plain|0.3": 0.33610188261351054,
+    "plain|0.35": 0.3360448807854137,
+    "plain|0.4": 0.3341873042983205,
+    "plain|0.45": 0.3350694444444444,
+    "plain|0.5": 0.3338222352596069,
+    "plain|0.55": 0.33233890214797135,
+    "plain|0.6": 0.3289753724536333,
+    "plain|0.65": 0.32682170542635663,
+    "plain|0.7": 0.3233609166136219,
+    "described|0.01": 0.4963131026659104,
+    "described|0.02": 0.49550333623440673,
+    "described|0.03": 0.4978012313104661,
+    "described|0.05": 0.49820574162679426,
+    "described|0.1": 0.4963280293757651,
+    "described|0.15": 0.4970560892469786,
+    "described|0.2": 0.4976525821596245,
+    "described|0.25": 0.49700031575623616,
+    "described|0.3": 0.4944320712694878,
+    "described|0.35": 0.49599487343800064,
+    "described|0.4": 0.4958091553836234,
+    "described|0.45": 0.49544863459037713,
+    "described|0.5": 0.4906526730075434,
+    "described|0.55": 0.4892277096453431,
+    "described|0.6": 0.4870675176352033,
+    "described|0.65": 0.4881355932203389,
+    "described|0.7": 0.4885077186963979
+  },
+  "prompts": {
+    "ANAT": "anatomie",
+    "CHEM": "produit chimique ou médicament",
+    "DEVI": "dispositif médical",
+    "DISO": "maladie ou trouble",
+    "GEOG": "zone géographique",
+    "LIVB": "être vivant",
+    "OBJC": "objet",
+    "PHEN": "phénomène",
+    "PHYS": "physiologie",
+    "PROC": "procédure médicale"
+  },
+  "descriptions": {
+    "ANAT": "structure anatomique : organe, tissu, cellule, partie du corps",
+    "CHEM": "médicament, substance chimique ou biologique, principe actif",
+    "DEVI": "dispositif médical : instrument, implant, matériel médical",
+    "DISO": "maladie, trouble, syndrome, symptôme ou signe clinique",
+    "GEOG": "lieu géographique : pays, ville, région",
+    "LIVB": "être vivant : humain, groupe de personnes, animal, micro-organisme",
+    "OBJC": "objet manufacturé non médical",
+    "PHEN": "phénomène biologique ou environnemental",
+    "PHYS": "fonction ou paramètre physiologique",
+    "PROC": "procédure médicale : acte diagnostique ou thérapeutique, chirurgie, examen"
+  },
+  "test_sentences": 427,
+  "test_seconds": 8.548040492925793,
+  "device": "cuda",
+  "metrics": {
+    "strict": {
+      "micro": {
+        "precision": 0.49594694178334564,
+        "recall": 0.3661588683351469,
+        "f1": 0.421283255086072,
+        "support": 1838
+      },
+      "macro_f1": 0.26378444649191773,
+      "per_type": {
+        "ANAT": {
+          "precision": 0.6944444444444444,
+          "recall": 0.5813953488372093,
+          "f1": 0.6329113924050633,
+          "support": 86
+        },
+        "CHEM": {
+          "precision": 0.763671875,
+          "recall": 0.5131233595800525,
+          "f1": 0.6138147566718994,
+          "support": 762
+        },
+        "DEVI": {
+          "precision": 0.31666666666666665,
+          "recall": 0.5,
+          "f1": 0.3877551020408163,
+          "support": 76
+        },
+        "DISO": {
+          "precision": 0.46382978723404256,
+          "recall": 0.38652482269503546,
+          "f1": 0.42166344294003877,
+          "support": 282
+        },
+        "GEOG": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14
+        },
+        "LIVB": {
+          "precision": 0.8636363636363636,
+          "recall": 0.0794979079497908,
+          "f1": 0.14559386973180077,
+          "support": 239
+        },
+        "OBJC": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 49
+        },
+        "PHEN": {
+          "precision": 0.05263157894736842,
+          "recall": 0.10344827586206896,
+          "f1": 0.06976744186046512,
+          "support": 29
+        },
+        "PHYS": {
+          "precision": 0.07462686567164178,
+          "recall": 0.136986301369863,
+          "f1": 0.0966183574879227,
+          "support": 73
+        },
+        "PROC": {
+          "precision": 0.3212121212121212,
+          "recall": 0.2324561403508772,
+          "f1": 0.2697201017811705,
+          "support": 228
+        }
+      }
+    },
+    "lenient": {
+      "micro": {
+        "precision": 0.6617538688282977,
+        "recall": 0.5359085963003264,
+        "f1": 0.5922195898524656,
+        "support": 1838
+      },
+      "macro_f1": 0.3639181167339364,
+      "per_type": {
+        "ANAT": {
+          "precision": 0.7916666666666666,
+          "recall": 0.6511627906976745,
+          "f1": 0.7145735392881128,
+          "support": 86
+        },
+        "CHEM": {
+          "precision": 0.955078125,
+          "recall": 0.7073490813648294,
+          "f1": 0.8127557486593915,
+          "support": 762
+        },
+        "DEVI": {
+          "precision": 0.4583333333333333,
+          "recall": 0.7368421052631579,
+          "f1": 0.5651376146788991,
+          "support": 76
+        },
+        "DISO": {
+          "precision": 0.7702127659574468,
+          "recall": 0.7695035460992907,
+          "f1": 0.7698579926889265,
+          "support": 282
+        },
+        "GEOG": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 14
+        },
+        "LIVB": {
+          "precision": 0.9090909090909091,
+          "recall": 0.08368200836820083,
+          "f1": 0.1532567049808429,
+          "support": 239
+        },
+        "OBJC": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 49
+        },
+        "PHEN": {
+          "precision": 0.07017543859649122,
+          "recall": 0.13793103448275862,
+          "f1": 0.09302325581395349,
+          "support": 29
+        },
+        "PHYS": {
+          "precision": 0.09701492537313433,
+          "recall": 0.1780821917808219,
+          "f1": 0.12560386473429952,
+          "support": 73
+        },
+        "PROC": {
+          "precision": 0.47878787878787876,
+          "recall": 0.3508771929824561,
+          "f1": 0.4049724464949378,
+          "support": 228
+        }
+      }
+    }
+  }
+}
